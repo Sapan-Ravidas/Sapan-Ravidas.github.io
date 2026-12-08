@@ -9,18 +9,22 @@
     <script src="https://kit.fontawesome.com/c2d0309806.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/skills.css">
+    <link rel="stylesheet" href="css/portfolio.css">
     <link rel="icon" href="images/icon.svg" sizes="110x110">
     <title>Sapan-Ravidas</title>
 </head>
 <body>
     <div class="nav-container">
         <header>
-            <a href="index.html" class="logo">SapanRavidas</a>
+            <a href="index.html" class="logo">Sapan Ravidas <span>| Software Developer</span></a>
             <nav>
                 <ul>
-                    <li><a href="#my-skills">My Skills</a></li>
-                    <li><a href="#my-work">My Work</a></li>
-                    <li><a href="#">Hire Me</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#my-skills">Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#my-work">Projects</a></li>
+                    <li><a href="#articles">Articles</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
         </header>
@@ -33,12 +37,18 @@
         </div>
     </div>
     <!---->
-    <div class="hero">
+    <div class="hero" id="about">
         <div class="content">
             <div class="stagger1">
-                <h1>Software Developer</h1>
+                <h1>Building Backend Systems &amp; Mobile Applications</h1>
             </div>
-            <div class="meet stagger1"> 
+            <div class="hero-copy stagger1">
+                <p>From the systems behind the scenes to the apps in your hand, I build practical software with reliable backends and thoughtful mobile experiences.</p>
+                <p class="hero-focus">Backend Development <span>|</span> Android <span>|</span> Full-Stack Projects</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#my-work">View My Work</a>
+                    <a class="button button-secondary" href="mailto:sapanravidas@gmail.com">Get in Touch</a>
+                </div>
             </div>
             <svg class="scroll stagger1" width="40" height="77" viewBox="0 0 40 77">
                 <g id="scroll" transform="translate(-253 -787)">
@@ -65,42 +75,65 @@
         </svg>   
     </div>
     <!---->
-    <section class="featured">
+    <section class="featured" id="articles">
         <div class="left">
             <div class="inner transition2">
-                <p class="subtitle">View Articles</p>
-                <a href="#" class="featured-title">PostgreSQL + Python3</a>
-                <p class="featured-description">In this post I have discussed - how we can interact with our postgres database using python3 application in three different ways ie. psycopg2, SqlAlchemy core and SqlAlchemy ORM. Also, how we can use Stored Procedure for our transactions. <a href="https://dev.to/sapanravidas/postgresql-with-python3-4dlg">click here </a></p>
-                <p>Further theres is other realted post which describe - how to populate data in our relation model from local csv files.... <a href="https://dev.to/sapanravidas/different-ways-to-load-data-from-csv-files-in-postgresql-5hl0">click here</a></p>
+                <h2>Technical Articles <span class="section-note">— Featured</span></h2>
+                <div class="article-card">
+                    <p class="featured-title">Working with PostgreSQL and Python</p>
+                    <p class="featured-description">Notes on connecting Python applications to PostgreSQL using psycopg2, SQLAlchemy Core and ORM, and stored procedures.</p>
+                    <a href="https://dev.to/sapanravidas/postgresql-with-python3-4dlg">Read article →</a>
+                    <a href="https://dev.to/sapanravidas/different-ways-to-load-data-from-csv-files-in-postgresql-5hl0">Loading data from CSV →</a>
+                </div>
             </div>
         </div>
-         <img class="right transition2" src="images/article.svg" alt="project">
+         <img class="right transition2" src="images/article.svg" alt="">
 
     </section>
     <!---->
     <section class="skills" id="my-skills">
         <div class="skill-container">
+            <h2>Core Tech Stack &amp; Skills</h2>
             <ul>
-                <li class="transition2">
-                    <div class="icon-container mobile one">
-                        <img src="images/mobile.svg" alt="APPs">
-                    </div>
-                    <p class="skills-title">Android</p>
-                    <p class="skills-description featured-description"><strong>Android | IOS</strong></p>
+                <li class="transition2 skill-group">
+                    <h3>Backend Development</h3>
+                    <div class="skill-tags"><span>Spring Boot</span></div>
                 </li>
-                <li class="transition2">
-                    <div class="icon-container web three">
-                        <img src="images/web.svg" alt="WEB-Apps">
-                    </div>
-                    <p class="skills-title">Backend System</p>
-                    <p class="skills-description featured-description"><strong>Spring Boot</strong></p>
+                <li class="transition2 skill-group">
+                    <h3>Mobile Applications</h3>
+                    <div class="skill-tags"><span>Android</span><span>iOS</span></div>
                 </li>
             </ul>
         </div>
     </section>
+    <section class="experience" id="experience">
+        <h2>Professional Experience</h2>
+        <div class="experience-timeline">
+            <article class="experience-item">
+                <div class="experience-card">
+                    <div class="experience-heading">
+                        <h3>Software Developer</h3>
+                        <span class="experience-dates">Jul 2022 – Sep 2026</span>
+                    </div>
+                    <p>Samsung R&amp;D, Noida</p>
+                </div>
+            </article>
+            <article class="experience-item">
+                <div class="experience-card">
+                    <div class="experience-heading">
+                        <h3>Intern</h3>
+                        <span class="experience-dates">Jan 2022 – Jun 2022</span>
+                    </div>
+                    <p>Samsung R&amp;D, Noida</p>
+                </div>
+            </article>
+        </div>
+    </section>
     <!---->
-    <section class="portfolio">
+    <section class="portfolio" id="my-work">
+        <h2>Featured Projects <span class="section-note">— Selected work</span></h2>
         <div class="portfolio-container transition3">
+            <div class="project-preview" data-repository="Sapan-Ravidas/weather" data-image="images/weather.svg"></div>
             <div class="portfolio-left">
                 <div class="inner">
                     <p class="subtitle">Mobile App</p>
@@ -110,10 +143,10 @@
                     <p><strong>Github Repository</strong> : <a href="https://github.com/Sapan-Ravidas/weather">https://github.com/Sapan-Ravidas/weather</a></p>
                 </div>
             </div>
-            <a href="https://github.com/Sapan-Ravidas/weather"><img src="images/weather.svg" alt="Weather"></a>
         </div>
 
         <div class="portfolio-container transition3">
+            <div class="project-preview" data-repository="moonstoper/Spider-ISTE-Project" data-image="images/spider.svg"></div>
             <div class="portfolio-left">
                 <div class="inner">
                     <p class="subtitle">Web App</p>
@@ -123,10 +156,10 @@
                     <p><strong>Github Repository</strong>: <a href="https://github.com/moonstoper/Spider-ISTE-Project">https://github.com/moonstoper/Spider-ISTE-Project</a></p>
                 </div>
             </div>
-            <a href="https://github.com/moonstoper/Spider-ISTE-Project"><img src="images/spider.svg" alt="Spider-ISTE"></a>
         </div>
 
         <div class="portfolio-container transition3">
+            <div class="project-preview" data-repository="Sapan-Ravidas/violinshala"></div>
             <div class="portfolio-left">
                 <div class="inner">
                     <p class="subtitle">Web App</p>
@@ -139,10 +172,9 @@
                     <p><strong>Github Repository:</strong> <a href="https://github.com/Sapan-Ravidas/violinshala">https://github.com/Sapan-Ravidas/violinshala</a></p>  
                 </div>
             </div>
-            <a href="#"><img src="images/violin.svg" alt="violinshala"></a>
         </div>
     </section>
-    <footer>
+    <footer id="contact">
         <div class="container text-center" style="margin-top : 30px;">
             <div class="row">
                 <div class="col-md-6">
@@ -167,5 +199,6 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.7.0/gsap.min.js" integrity="sha512-2fk3Q4NXPYAqIha0glLZ2nluueK43aNoxvijPf53+DgL7UW9mkN+uXc1aEmnZdkkZVvtJZltpRt+JqTWc3TS3Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.7.0/ScrollTrigger.min.js" integrity="sha512-jNJOCd1PIjJoUa1XTDKaPdBLNUe4OJTrltKG+70O5ghYZ943nTRGIzjObwC2JtSm1fG7T06GbUApR2eirIU/jA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <script src="js/main.js"></script>
+    <script src="js/projects.js"></script>
 </body>
 </html>
